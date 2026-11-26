@@ -76536,5 +76536,12 @@
     "author": "sumi-1124",
     "description": "Tag passages inside PDFs with colored highlights, notes, and a tag browser. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "sumi1124/obsidian-pdf-tagger"
+  },
+  {
+    "id": "academic-work",
+    "name": "Academic Work",
+    "author": "benjaminkost",
+    "description": "Filter [!question] callouts into a sidebar or template note, split notes into atomic notes with automatic PDF footnotes, batch-create notes from templates, and insert PDF page footnotes.",
+    "repo": "benjaminkost/academic-work"
   }
 ]
